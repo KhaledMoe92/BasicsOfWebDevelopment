@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registered users | Khaled Mohamed Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Khaled Mohamed</h1>
+        <p>Landscape Architect | Urban Designer | BIM Specialist</p>
+        <p>Designing Sustainable and Inspiring Outdoor Spaces</p>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="register.html">Register</a>
+            <a href="registered.html" aria-current="page">Registered users</a>
+            <a href="../index.html">Assignments</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Registered users</h2>
+            <p>These entries are saved in this browser. Passwords are never stored.</p>
+            <div class="table-wrap" role="region" aria-label="Saved registrations" tabindex="0">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col" data-field="fullname">Full Name</th>
+                            <th scope="col" data-field="email">Email Address</th>
+                            <th scope="col" data-field="username">Username</th>
+                            <th scope="col" data-field="password">Password</th>
+                            <th scope="col" data-field="usertype">User Type</th>
+                            <th scope="col" data-field="terms">Terms of Use</th>
+                            <th scope="col" data-field="source">Source</th>
+                            <th scope="col" data-field="submittedAt">Registered at (UTC)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-rows"></tbody>
+                </table>
+            </div>
+            <button type="button" class="register-button" id="clear-table">Clear saved data</button>
+            <p id="table-status" role="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Khaled Mohamed | Landscape Architecture Portfolio</p>
+        <p>Designed with HTML and CSS</p>
+    </footer>
+
+</body>
+</html>
